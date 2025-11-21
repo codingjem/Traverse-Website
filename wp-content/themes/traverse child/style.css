@@ -1,0 +1,50 @@
+/**
+ * Theme Name: traverse Child
+ * Template:   traverse
+ * 
+ */
+
+/*Comments seciton */
+#comments {
+    padding-top: 3em;
+}
+.comment {
+    margin-bottom: 20px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 20px;
+}
+.comment-avatar {
+    float: left;
+    margin-right: 45px;
+}
+.comment-content {
+    overflow: hidden;
+}
+.comment-author {
+    font-weight: bold;
+}
+.comment-text-not-found {
+    margin-bottom: 20px;
+}
+img.avatar.avatar-96.photo {
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+}
+.comment-respond {
+    padding-top: 1.5em;
+}
+#reply-title {
+    font-size: 1.25em !important;
+}
+input#submit.submit {
+    background-color: #0078b6;
+    border-radius: 32px;
+    color: #fff !important;
+    font-weight: 600 !important;
+    padding: 10px 35px !important;
+    border-width: 0;
+}
+.comment-form-comment label {
+    display: block !important;
+}
