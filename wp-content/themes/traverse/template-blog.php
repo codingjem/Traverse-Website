@@ -19,13 +19,14 @@ get_header();
                 </div>
                 <div class="row">
                 <?php
+                $paged = (get_query_var('paged')) ? get_query_var('paged') : 1;
                 $args = array(
                     'posts_per_page' => 2,
-                    'offset' => 0, // Specifies the number of posts to skip before starting to fetch the posts.
                     'orderby' => 'date',
                     'order' => 'DESC',
                     'post_type' => 'post',
                     'post_status' => 'publish',
+                    'paged' => $paged,
                 );
                 $custom_query = new WP_Query($args);
                 if ($custom_query->have_posts()) :
@@ -55,7 +56,9 @@ get_header();
                 endif;        
                 ?>
                 </div>
-                <div class="pagination"></div>
+                <div class="pagination">
+                    <?php do_action('custom_hook_tr_blog_pagination', $custom_query); ?>
+                </div>
             </div>
         </section>
 <?php
